@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cane.capital/sitemap.xml
