@@ -1,0 +1,17 @@
+# Cane Capital LLC
+
+> Cane Capital LLC is a Nevada limited liability company and operator of the Cane Capital Digital Network — a portfolio of primary-source B2B calculators, statutory fee indexes, and benchmark directories.
+
+## Official Site
+- Homepage: https://cane.capital/
+- Privacy Policy: https://cane.capital/privacy/
+- Terms of Use: https://cane.capital/terms/
+- Legal & Affiliate Disclosure: https://cane.capital/disclosure/
+- Contact: inquiry@cane.capital
+
+## Cane Capital Digital Network
+- [HireCostIndex](https://hirecostindex.com/): Primary-source global EOR, international employer payroll tax, and US state hiring cost calculators.
+- [ContractorBondIndex](https://contractorbondindex.com/): State contractor licensing fees, statutory surety bond requirements, and commercial trade insurance calculators.
+- [EntityFeeIndex](https://entityfeeindex.com/): Official Secretary of State LLC formation fees, annual report costs, and registered agent compliance benchmarks across all 50 US states.
+- [StackCostIndex](https://stackcostindex.com/): Transparent TCO and pricing calculators for AI voice/LLM APIs, workflow automation (Make, Zapier, n8n), and managed cloud hosting.
+- [FleetCostIndex](https://fleetcostindex.com/): Primary-source FMCSA UCR fee brackets, IFTA fuel tax calculators, and owner-operator cost-per-mile benchmarks.
