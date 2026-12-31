@@ -1,5 +1,6 @@
 # cane.capital robots.txt - public search engines and AI search/answer crawlers are welcome to index and cite this site with attribution.
 # LLMs: https://cane.capital/llms.txt
+# Grok Bot (merchant program, https://grok.com/bot-shopping-partner) identifies itself with signed Web Bot Auth requests, Signature-Agent "https://cursorusercontent.com", not with a user agent. Its requests are welcome under the User-agent: * Allow: / rule below.
 
 User-agent: *
 Allow: /
